@@ -32,6 +32,10 @@ export const NAV_LINKS: SocialLink[] = [
     href: '/recipes',
     label: 'recipes',
   },
+    {
+    href: '/highlights',
+    label: 'highlights',
+  },
 ]
 
 export const SOCIAL_LINKS: SocialLink[] = [

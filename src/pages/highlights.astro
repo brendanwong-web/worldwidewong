@@ -1,0 +1,36 @@
+---
+import { getCollection } from "astro:content";
+import { getAlbumImages } from '@/lib/data-utils'
+import { Image } from "astro:assets";
+import Callout from '@/components/Callout.astro'
+import Breadcrumbs from '@/components/Breadcrumbs.astro'
+import { getEntry, render } from 'astro:content';
+import IngList from "@/components/IngList.astro";
+import PageHead from '@/components/PageHead.astro'
+import Link from '@/components/Link.astro'
+import PostHead from '@/components/PostHead.astro'
+import PostNavigation from '@/components/PostNavigation.astro'
+import SubpostsHeader from '@/components/SubpostsHeader.astro'
+import SubpostsSidebar from '@/components/SubpostsSidebar.astro'
+import TOCHeader from '@/components/TOCHeader.astro'
+import TOCSidebar from '@/components/TOCSidebar.astro'
+import { badgeVariants } from '@/components/ui/badge'
+import { Button } from '@/components/ui/button'
+import Layout from '@/layouts/Layout.astro'
+import Recipe from '@/components/Recipe.astro'
+import { formatDate } from '@/lib/utils'
+
+import * as greatPost from "../content/highlights.md";
+const compiled = await greatPost.compiledContent();
+const posts = Object.values(import.meta.glob("./posts/*.md", { eager: true }));
+---
+
+<Layout class="max-w-3xl">
+    <PageHead slot="head" title="Recipes" />
+
+    <section>
+      <div class="prose">
+        <Fragment set:html={compiled} />
+      </div>
+    </section>
+</Layout>
