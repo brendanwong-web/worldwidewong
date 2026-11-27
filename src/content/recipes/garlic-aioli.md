@@ -11,6 +11,16 @@ ingredients:
       - 1 tsp salt
       - 2 garlic cloves
       - lemon juice
+      - 1 cup oil
+      - 1 tsp paprika powder
+  - subtitle: infused oil
+    ingList:
+      - neutral oil
+      - shallots/onions
+      - spring onions
+      - garlic
+      - ginger
+      - sichuan pepper powder
 cover: ./bread.jpg
 coverAlt: This is bread
 ---
